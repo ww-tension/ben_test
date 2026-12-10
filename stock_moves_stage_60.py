@@ -1,5 +1,3 @@
-# === Stage 60: Добавь финальную справку по командам и примеры использования ===
-# Project: StockMoves
 def demo():
     """Примеры использования команд StockMoves."""
     print("=== StockMoves: примеры команд ===")
@@ -25,6 +23,12 @@ def demo():
     print("  show lots <товар> - список партий")
     print("  report items - отчёт по остаткам и сумме")
     print("  help - эта справка")
+
+
+def main() -> None:
+    """Точка входа проекта StockMoves."""
+    print("StockMoves: демонстрационный запуск")
+
 
 if __name__ == "__main__":
     demo()
